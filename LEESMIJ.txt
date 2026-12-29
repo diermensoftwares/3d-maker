@@ -7,5 +7,6 @@
    en open de app via het icoon.
 3. Zet in Instellingen "Zonder internet gebruiken" aan en wacht tot de balk vol is.
 
-Nieuwe versie: vervang alle bestanden. Staat de instelling aan, dan haalt de app
+Nieuwe versie: zet alle bestanden erbij en laat de oude .xz-bestanden nog een paar
+dagen staan; wie de vorige pagina nog open heeft, kan ze nodig hebben. Staat de instelling aan, dan haalt de app
 de nieuwe versie op zodra er internet is; je ziet hem bij de volgende keer openen.
