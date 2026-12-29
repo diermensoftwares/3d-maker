@@ -1,0 +1,13 @@
+3D Maker als website die ook zonder internet opent
+==================================================
+
+1. Zet ALLE bestanden uit deze map samen op een website met https
+   (bijvoorbeeld GitHub Pages, Netlify of je eigen webruimte).
+2. Open het adres een keer met internet. Wacht op de melding
+   "3D Maker staat nu op dit toestel en werkt ook zonder internet."
+3. iPhone/iPad: open het adres in Safari, kies Deel > Zet op beginscherm.
+   Open de app daarna een keer via het icoon MET internet en wacht weer op de melding.
+   Edge: kies in het adresveld "App beschikbaar, installeren".
+
+Nieuwe versie: vervang alle bestanden. De app haalt de nieuwe versie op zodra er
+internet is; je ziet hem bij de volgende keer openen.
