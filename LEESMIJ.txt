@@ -7,6 +7,6 @@
    en open de app via het icoon.
 3. Zet in Instellingen "Zonder internet gebruiken" aan en wacht tot de balk vol is.
 
-Nieuwe versie: zet alle bestanden erbij en laat de oude .xz-bestanden nog een paar
-dagen staan; wie de vorige pagina nog open heeft, kan ze nodig hebben. Wie de app open
+Nieuwe versie: zet alle bestanden erbij en laat de .xz-bestanden van de vorige versie
+staan tot de volgende keer; de vorige pagina kan ze kort nog nodig hebben. Wie de app open
 heeft, krijgt vanzelf de vraag om bij te werken.
